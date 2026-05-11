@@ -1,0 +1,41 @@
+DOCUMENTAÇÃO DO PROJETO - POKÉDEX PWA
+=========================================
+
+1. VISÃO GERAL
+Este projeto consiste em um aplicativo web (Pokedex) moderno, responsivo e com suporte a funcionamento offline. O objetivo foi criar uma interface colorida, atrativa e quase infantil, mantendo padrões modernos de design (glassmorphism, animações suaves).
+
+2. TECNOLOGIAS UTILIZADAS
+- React.js: Biblioteca principal para construção da interface de usuário.
+- Vite: Ferramenta de build super rápida usada para inicializar o projeto.
+- vite-plugin-pwa: Plugin para transformar a aplicação web em um Progressive Web App (PWA), permitindo instalação e acesso offline.
+- React Router Dom: Gerenciamento de rotas (navegação entre Início, Favoritos e Detalhes do Pokémon).
+- Axios: Cliente HTTP utilizado para fazer requisições à PokeAPI.
+- Fuse.js: Biblioteca leve para pesquisa fuzzy (tolerância a erros ortográficos na barra de pesquisa).
+- Lucide React & SVGs Customizados: Utilizados para ícones. O projeto conta com ícones customizados em SVG da Pokebola e da clássica "Casa do Red" de Pokémon Fire Red.
+- CSS Modules & CSS Variables: Utilizados para estilização, mantendo o escopo local nos componentes e facilitando a tematização baseada nos tipos dos Pokémon e layouts responsivos de Grid e Sidebar.
+- LocalStorage API: Usado em conjunto com a Context API do React para salvar e persistir a lista de Pokémon favoritos localmente.
+
+3. FUNCIONALIDADES IMPLEMENTADAS
+- Design Imersivo: Fundo em pixel art inspirado nos jogos clássicos de Gameboy Advance, com elementos de Glassmorphism (vidro translúcido) para menus e cartões, além de um logo com fonte retrô.
+- Filtro de Regiões (Sidebar): Menu lateral responsivo que permite listar todos os Pokémon filtrados por geração (de Kanto a Paldea), carregando-os localmente de 20 em 20.
+- Busca Inteligente com Corretor: Barra de pesquisa global que utiliza Fuse.js para sugerir nomes corretos caso o usuário digite com erros ortográficos (ex: "Pikashu" sugere "pikachu").
+- Detalhes Completos e Variedades: A tela de perfil do Pokémon exibe Peso, Altura, Tipos, Fraquezas e barras de status animadas. Possui uma barra de seleção que lê dinamicamente todas as "Variedades" oficiais da PokeAPI, suportando a exibição em tempo real de Mega Evoluções, Gigantamax e formas regionais com atributos atualizados.
+- IA Tática (Gerador de Times): Uma aba inovadora que emula um sistema de Inteligência Artificial para sorteio estratégico. O algoritmo se conecta à API de gerações e sorteia 6 Pokémon aleatórios únicos da região selecionada, montando um time dinâmico com simulação de "loading" futurista.
+- Sistema de Favoritos: Substituição inteligente de botões por ícones de Pokebola interativos. O estado de favoritos persiste localmente no navegador (LocalStorage), podendo ser visualizado na aba "Favoritos".
+- PWA / Modo Offline: Configurado pelo VitePWA com estratégias de Workbox para armazenar requisições em cache, permitindo acessar dados já visualizados sem internet.
+
+4. ESTRUTURA DO CÓDIGO
+- /src/components: Contém componentes reutilizáveis como `Header`, `PokemonCard`, e ícones em SVG (`PokeballIcon`, `RedHouseIcon`).
+- /src/pages: Contém as páginas principais: `Home` (com a sidebar e search), `Favorites`, `PokemonDetails` (com a lógica de Variedades/Megas) e `AiTeam` (gerador tático).
+- /src/services/api.js: Centraliza todas as chamadas HTTP para a API externa (PokeAPI).
+- /src/context/FavoritesContext.jsx: Mantém o estado global da lista de favoritos, lendo e salvando no localStorage.
+- /src/index.css: Define as variáveis globais de cor para todos os 18 tipos de Pokémon e estilos utilitários como `.glass` e `.fade-in`.
+
+5. COMO EXECUTAR
+- Certifique-se de ter o Node.js instalado.
+- Abra o terminal na pasta "pokedex_portifolho".
+- Rode "npm install" para baixar as dependências.
+- Rode "npm run dev" para iniciar o servidor de desenvolvimento.
+
+=========================================
+Gerado via assistente IA Antigravity.

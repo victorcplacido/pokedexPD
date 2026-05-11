@@ -1,0 +1,206 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.wrapper::after {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.backBtn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  padding: 10px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header {
+  padding: 80px 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  z-index: 2;
+}
+
+.titleInfo h1 {
+  font-size: 2.5rem;
+  text-transform: capitalize;
+  margin-bottom: 10px;
+}
+
+.types {
+  display: flex;
+  gap: 10px;
+}
+
+.typeBadge {
+  background: rgba(255, 255, 255, 0.3);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 1rem;
+  text-transform: capitalize;
+}
+
+.idNumber {
+  font-size: 1.5rem;
+  font-weight: bold;
+  opacity: 0.8;
+}
+
+.imageContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: -20px;
+  z-index: 3;
+  height: 250px;
+}
+
+.image {
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
+}
+
+.card {
+  flex: 1;
+  background: var(--white);
+  border-radius: 40px 40px 0 0;
+  padding: 40px 30px;
+  color: var(--text-main);
+  z-index: 2;
+  margin-top: -40px;
+}
+
+.formSelector {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.formSelectorScroll {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  scrollbar-width: thin;
+}
+
+.formSelector button, .formSelectorScroll button {
+  padding: 8px 20px;
+  border-radius: 20px;
+  background: #f0f0f0;
+  color: var(--text-muted);
+  font-weight: bold;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.formSelector button.activeForm, .formSelectorScroll button.activeForm {
+  background: var(--text-main);
+  color: white;
+}
+
+.measurements {
+  display: flex;
+  justify-content: space-around;
+  background: var(--bg-color);
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.measure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+.val {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.sectionTitle {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.statRow {
+  display: flex;
+  align-items: center;
+}
+
+.statName {
+  width: 120px;
+  color: var(--text-muted);
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+
+.statVal {
+  width: 40px;
+  font-weight: bold;
+  text-align: right;
+  margin-right: 15px;
+}
+
+.statBarBg {
+  flex: 1;
+  height: 8px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.statBarFill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 1s ease-out;
+}
+
+.weaknesses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.weakBadge {
+  color: white;
+  padding: 5px 15px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+}

@@ -1,0 +1,137 @@
+.container {
+  padding: 40px 20px;
+  max-width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  background-image: linear-gradient(rgba(246, 248, 252, 0.85), rgba(246, 248, 252, 0.95)), url('/bg_pixel.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.icon {
+  color: var(--type-electric);
+  margin-bottom: 15px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #1a1a24;
+}
+
+.header p {
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background: var(--white);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: var(--card-shadow);
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+}
+
+.controls label {
+  font-weight: bold;
+  color: var(--text-muted);
+}
+
+.controls select {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+  font-family: var(--font-family);
+  font-size: 1rem;
+  outline: none;
+}
+
+.generateBtn {
+  width: 100%;
+  padding: 15px;
+  background: var(--type-psychic);
+  color: white;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: opacity 0.2s;
+  box-shadow: 0 4px 15px rgba(249, 85, 135, 0.4);
+}
+
+.generateBtn:hover {
+  opacity: 0.9;
+}
+
+.generateBtn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.loadingBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.statusText {
+  margin-top: 20px;
+  font-family: monospace;
+  color: var(--type-psychic);
+  font-size: 1.1rem;
+}
+
+.teamResult {
+  margin-top: 40px;
+}
+
+.teamResult h2 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
